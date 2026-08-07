@@ -1,0 +1,144 @@
+*{
+
+box-sizing: border-box;
+
+font-family: Roboto, sans-serif;
+}
+
+body{
+ background-image: url(./assets/imagem_2026-08-06_173950628.png);
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+
+
+
+
+
+
+
+height: 100vh;
+
+   
+}
+
+
+
+.img1{
+  position: absolute;
+ left: 0;
+  top: 75%;
+    display: flex;
+   align-items: center;
+   margin-bottom: 1500px;
+    height: 250px;
+    width: 100%;
+    margin: 0px 15px;
+    border-radius: 30px;
+margin-bottom: 50px;
+padding-top: 1px;
+padding-left: 1400px;
+padding-right: 100px;
+  }
+.img2{
+  position: absolute;
+ left: 0;
+  top: 45%;
+    display: flex;
+   align-items: center;
+   margin-bottom: 1500px;
+    height: 250px;
+    width: 100%;
+    margin: 0px 15px;
+    border-radius: 30px;
+margin-bottom: 1000px;
+padding-top: 1px;
+padding-left: 1400px;
+padding-right: 100px;
+  }
+
+  
+
+  .img3{
+    position: absolute;
+    top: 15%;
+    left: 0;
+    display: flex;
+    align-items: center;
+    height: 250px;
+    width: 100%;
+    margin: 0px 15px;
+    border-radius: 30px;
+margin-bottom: 20px;
+padding-top: 1px;
+padding-left: 1400px;
+padding-right: 100px;
+  }
+
+header{
+
+height: 122px;
+padding-inline: 72px;
+display:flex;
+align-items: center;
+gap: 32px;
+
+  ul{
+display: flex;
+gap: 32px;
+list-style: none;
+
+     a{
+        text-decoration: none;
+        font-size: 22px;
+        color: #e1e1e6;
+     }
+
+
+     .ativa{
+
+
+
+
+      color: #fff;
+      font-weight: 700;
+     }
+
+
+     }
+   }
+ 
+main{
+  a{
+   display: flex;
+   margin-top: 20%;
+   font-size: 18px;
+  }
+        margin-left: 102px;
+        color: #fff;
+        margin-top: 63px;
+
+        h1{
+color: antiquewhite;
+            font-size: 60px;
+            margin-bottom: 16px;
+         font-family: lato;
+
+        }
+        h2{
+           max-width: 648px;
+            line-height: 160%;
+            font-size: 30px;
+        }
+
+        p{
+          color: brown;
+            max-width: 800px;
+            line-height: 160%;
+            font-size: 18px;
+          background-color: burlywood;
+          border-radius: 10px;
+          width: 1200px;
+        }
+       }
+     
